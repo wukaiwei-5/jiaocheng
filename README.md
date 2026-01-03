@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Siggraph 2019/2020 OptiX 7 (and newer) Course Tutorial Code
 
 ## General Note(s) on this Repo/Sample Code
@@ -427,3 +428,6 @@ to serve as inspiration:
 
 Whichever of these - or other - features you might want to play around with: Let me know how it works out ... and have fun doing it!
 
+=======
+# jiaocheng
+>>>>>>> f6a50b7b1b089c9110289d5d23aa7137eccb57c1
